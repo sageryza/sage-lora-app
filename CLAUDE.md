@@ -10,3 +10,7 @@
   commentary mixed in, never split across sections or styled headers.
 - **No military / 24-hour time.** Write times in 12-hour format with am/pm, in
   US Pacific (the user's timezone).
+- **Deliverables go last.** When a message includes a generated file — audio,
+  image, video, or any downloadable deliverable — send it as the final item,
+  after all explanatory text, so it's easy to find and never buried
+  mid-message.
